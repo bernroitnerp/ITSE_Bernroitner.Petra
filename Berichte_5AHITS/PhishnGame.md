@@ -76,11 +76,5 @@ Wenn man wie hier nur den "Syskey" hat, aber keine SYSTEM-Registrierungsdatei od
 Ein Wechsel auf ältere Mimikatz-Versionen (2.1.1, 2.2.1) brachte keine Änderung. 
 
 *Der Angriff ist an den Sicherheitsmechanismen von Windows 11 gescheitert.*
-
-„Obwohl der Rubber Ducky in der Lage ist, in Sekunden Befehle einzutippen, und Mimikatz mit Administratorrechten gestartet werden konnte, hat Windows 11 durch den standardmäßig aktivierten LSA-Schutz den Zugriff auf den LSASS-Speicher blockiert. Allein physischer Zugriff und Administratorrechte reichen auf modernen Windows-Systemen nicht aus, um Anmeldedaten zu stehlen. Die mehrschichtigen Schutzmechanismen (LSA Protection, Credential Guard, Defender-Signaturen) haben den Angriff wirksam abgewehrt."
-
-Wichtiger Hinweis für die Dokumentation: Der PoC zeigt nicht, dass Mimikatz „nicht funktioniert", sondern dass moderne Windows-Systeme wirksame Gegenmaßnahmen gegen Credential Dumping besitzen – vorausgesetzt, sie sind aktiviert und aktuell. Genau das ist die zentrale Erkenntnis für eine Cybersecurity-Arbeit.
-
-
 Dieser Versuch zeigt nicht, dass Mimikatz nicht funktioniert, sondern dass die Sicherheitsmechanismen von Windows 11 stärker sind und es gute Gegenmaßnahmen gegen *Credential Dumping* gibt. Die mehrschichtigen Schutzmechanismen (LSA Protection, Credential Guard, Defender-Signaturen) haben den Versuch abgewehrt bzw. blockiert.
 
