@@ -25,8 +25,9 @@ Es liest nur den lokalen Speicher des Rechners aus, auf dem es ausgeführt wird.
 
 Ursprünglich war der Plan, Mimikatz auf einem Rubber Ducky auszuführen, nachdem man sich auf dem Rechner angemeldet hat. 
 
-
 1. Mimikatz von der offiziellen GitHub-Seite heruntergeladen und entpacken. (https://github.com/gentilkiwi/mimikatz/releases)
+<img width="678" height="227" alt="image" src="https://github.com/user-attachments/assets/0d663871-971f-4331-93c6-35640291a24c" />
+
 2. Windows Defender erkannte das Tool sofort als „HackTool" und blockierte Download.
 3. Windows Defender und den Browser SmartScreen ausschalten
 4. zusätzlich Ordnerausschluss in den Defender-Einstellungen (da darf was "bösartiges" liegen)
@@ -34,8 +35,22 @@ Ursprünglich war der Plan, Mimikatz auf einem Rubber Ducky auszuführen, nachde
 
 *Testbefehle:*
 ```privilege::debug``` -> erfolgreich (Antwort = Privilege '20' OK).
+<img width="235" height="48" alt="image" src="https://github.com/user-attachments/assets/77fdda58-d0df-45da-8fa6-8ebcae8586f6" />
+
 
 ```sekurlsa::logonpasswords``` -> schlug fehl (Antwort =  ERROR kuhl_m_sekurlsa_acquireLSA)
+<img width="567" height="50" alt="image" src="https://github.com/user-attachments/assets/aeef9178-f0a2-4eec-a5d7-7ab6860e0da3" />
+
+```lsadump::sam``` -> teilweise (Antwort = Domain und Syskey + Zugriff verweigert)
+
+Es versucht lokale Benutzer-Hashes direkt aus der SAM-Datenbank der Festplatte zu lesen
+<img width="783" height="92" alt="image" src="https://github.com/user-attachments/assets/c8287580-c6b9-44b3-95d0-cf559ca325fa" />
+
+Syskey wird verwendet, um den Boot Key der SAM-Datenbank und andere Systemgeheimnisse zu schützen. 
+
+
+
+
 
 - Der Fehler *acquireLSA* bedeutet, dass Windows den Zugriff auf den LSASS-Speicher verweigert. 
 - Ursache: LSA-Schutz (RunAsPPL) -> ab Windows 11 bei Neuinstallationen standardmäßig aktiv 
