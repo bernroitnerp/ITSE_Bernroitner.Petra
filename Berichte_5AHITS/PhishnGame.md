@@ -6,7 +6,7 @@
 
 
 
-# Mimikatz im Proof-of-Concept zu Windows-Anmeldedaten
+## Mimikatz im Proof-of-Concept zu Windows-Anmeldedaten
 
 **Was ist Mimikatz?**
 Mimikatz ist ein Open-Source-Tool mit dem man eine Windows Sicherheitslücke zeigen kann: Windows speichert Anmeldeinformationen (Passwörter, Hashes, Kerberos-Tickets) teilweise im Klartext im Arbeitsspeicher des Prozesses lsass.exe (Local Security Authority Subsystem Service).Mimikatz liest diesen Speicher aus und macht die dort liegenden Daten sichtbar.
