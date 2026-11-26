@@ -40,6 +40,7 @@ Ursprünglich war der Plan, Mimikatz auf einem Rubber Ducky auszuführen, nachde
 <img width="235" height="48" alt="image" src="https://github.com/user-attachments/assets/77fdda58-d0df-45da-8fa6-8ebcae8586f6" />
 
 
+
 ```sekurlsa::logonpasswords``` -> schlug fehl (Antwort =  ERROR kuhl_m_sekurlsa_acquireLSA)
 
 <img width="567" height="50" alt="image" src="https://github.com/user-attachments/assets/aeef9178-f0a2-4eec-a5d7-7ab6860e0da3" />
@@ -49,6 +50,7 @@ Ursprünglich war der Plan, Mimikatz auf einem Rubber Ducky auszuführen, nachde
 - kennzeichnet *lsass.exe* als geschützten Prozess, sogar mit Administratorrechte kann man den Speicher nicht auslesen
 - es kann Credential Guard aktiv sein ->  Anmeldeinformationen werden in einer virtualisierten Umgebung isoliert und Auslesen von Klartextpasswörter vollständig verhindert
   
+
 
 ```lsadump::sam``` -> teilweise (Antwort = Domain und Syskey + Zugriff verweigert)
 
