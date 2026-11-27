@@ -76,7 +76,12 @@ Wenn man wie hier nur den "Syskey" hat, aber keine SYSTEM-Registrierungsdatei od
 
 Ein Wechsel auf ältere Mimikatz-Versionen (2.1.1, 2.2.1) brachte keine Änderung. 
 
+
 ### Endergebnis
 *Der Angriff ist an den Sicherheitsmechanismen von Windows 11 gescheitert.*
 Dieser Versuch zeigt nicht, dass Mimikatz nicht funktioniert, sondern dass die Sicherheitsmechanismen von Windows 11 stärker sind und es gute Gegenmaßnahmen gegen *Credential Dumping* (Anmeldeinformationsdiebstahl) gibt. Die mehrschichtigen Schutzmechanismen (LSA Protection, Credential Guard, Defender-Signaturen) haben den Versuch abgewehrt bzw. blockiert.
+
+
+*Die KI Deepseek hat bei allgemeinen Fragen geholfen wie z.B. "Was macht Mimikatz" und bei der Suche von bestimmten Befehlen. 
+Anhand der Information wurden die Texte selbst geschrieben.*
 
